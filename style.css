@@ -140,3 +140,54 @@ li.checked::before{
 .contain-list li span:hover{
   color: cadetblue;
 }
+
+
+
+
+@media (max-width: 480px) {
+  .container {
+    width: 95%;
+    margin-top: 20px;
+    padding: 15px;
+  }
+
+  .title {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .container h2 {
+    font-size: 20px;
+  }
+
+  .add {
+    width: 100%;
+    height: 40px;
+    flex-direction: row;
+    padding: 0 8px;
+  }
+
+  .add input {
+    font-size: 15px;
+    padding: 5px;
+  }
+
+  .add button {
+    width: 60px;
+    height: 35px;
+    font-size: 14px;
+  }
+
+  .contain-list {
+    width: 100%;
+  }
+
+  .contain-list li {
+    font-size: 16px;
+    padding-left: 25px;
+  }
+
+  .contain-list li span {
+    right: 5px;
+  }
+}
